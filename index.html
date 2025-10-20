@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tic-Tac-Toe Preethi's Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <header>
+        <div class="logo">TTT</div>
+        <div>
+          <h1>Tic-Tac-Toe</h1>
+          <p class="lead">
+            Play locally (2 players) or against CPU. Click a cell to play — first to 3 in a row wins.
+          </p>
+          <div class="controls">
+            <button class="btn" id="restartBtn">Restart</button>
+            <button class="btn ghost" id="resetScoreBtn">Reset Score</button>
+            <label class="muted">Mode:</label>
+            <select id="modeSelect" class="btn ghost">
+              <option value="pvp">2 Players (Local)</option>
+              <option value="pvc">vs CPU (Easy)</option>
+            </select>
+          </div>
+        </div>
+      </header>
+
+      <div class="line"></div>
+
+      <div class="main">
+        <div class="board-wrap">
+          <div id="board" class="board"></div>
+        </div>
+
+        <div class="info">
+          <div class="panel">
+            <div class="score">
+              <div class="item"><div class="muted">Player X</div><div id="scoreX" class="big">0</div></div>
+              <div class="item"><div class="muted">Draws</div><div id="scoreD" class="big">0</div></div>
+              <div class="item"><div class="muted">Player O</div><div id="scoreO" class="big">0</div></div>
+            </div>
+            <div class="turn-status">
+              <div>
+                <div class="muted">Turn</div>
+                <div id="turnIndicator" class="big highlight">X</div>
+              </div>
+              <div style="text-align:right">
+                <div class="muted">Status</div>
+                <div id="status" class="big">Ready</div>
+              </div>
+            </div>
+            <footer>
+              <div class="mode muted">Difficulty: <span id="difficulty">Easy</span></div>
+              <div style="display:flex;gap:8px">
+                <button class="btn ghost" id="undoBtn">Undo</button>
+                <button class="btn" id="aiToggle">Swap Sides</button>
+              </div>
+            </footer>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+<script src="script.js"></script>
+</body>
+</html>
